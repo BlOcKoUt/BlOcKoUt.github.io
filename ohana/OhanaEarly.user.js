@@ -2,7 +2,7 @@
 // @name         Ohana Early
 // @namespace    OhanaEarly
 // @author       NekoNormalan
-// @version      0.2.0
+// @version      0.2.1
 // @description  Tiny helper for slow computers: catches the Hero Wars class registry at the very start and makes the game's first login request wait for Ohana Generals (Login As).
 // @match        https://apps-1701433570146040.apps.fbsbx.com/*
 // @match        http://localhost:8790/*
@@ -19,7 +19,9 @@
     // 0.2.0 (2026-12-21): Login As works by rewriting the game's first request (flash-vars). When Ohana Generals starts after that request, the game logs in as your own
     //   account. Here that one request waits until Generals says its hooks are in place (window.__ohGenReady, at most 12 s), then it is opened again so Generals sees it.
     //   Nothing is read from it and nothing is changed by this script.
-    try { window.__ohEarly = '0.2.0';
+    // 0.2.1 (2026-12-21): what this script saw when it started, for the report Ohana Generals sends when it starts after the game (nothing else is sent)
+    try { window.__ohEarlyInfo = { v: '0.2.1', at: Math.round(performance.now()), state: document.readyState, scripts: document.scripts.length, game: !!document.querySelector('script[src*="heroes"]'), canvas: !!document.querySelector('canvas'), lime: typeof window.lime !== 'undefined' }; } catch (e) {}
+    try { window.__ohEarly = '0.2.1';
         const P = XMLHttpRequest.prototype, open0 = P.open, send0 = P.send, hdr0 = P.setRequestHeader;
         P.open = function (m, u) { try { this.__oeArgs = Array.prototype.slice.call(arguments); this.__oeH = []; } catch (e) {} return open0.apply(this, arguments); };
         P.setRequestHeader = function (n, v) { try { if (this.__oeH) this.__oeH.push([n, v]); } catch (e) {} return hdr0.apply(this, arguments); };
