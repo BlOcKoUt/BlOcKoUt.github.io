@@ -3,7 +3,7 @@
 // @namespace    OhanaGenerals
 // @author       NekoNormalan
 // @license      Copyright NekoNormalan
-// @version      0.33.12
+// @version      0.33.13
 // @description  Ohana Generals: Hero Wars account headers and Login As manager, plus server tools for clan war planning.
 // @match        https://apps-1701433570146040.apps.fbsbx.com/*
 // @match        https://*.facebook.com/gaming/play/1701433570146040*
@@ -19,10 +19,10 @@
 // @connect      ohana.nekonormalan.com
 // @connect      nekonormalan.cloudflareaccess.com
 // @sandbox      raw
-// @require      https://nekonormalan.com/ohana/OhanaGenerals.js?v=0.33.12-74cb6343
+// @require      https://nekonormalan.com/ohana/OhanaGenerals.js?v=0.33.13-1fedba84
 // @updateURL    https://nekonormalan.com/ohana/OhanaGenerals.user.js
 // @downloadURL  https://nekonormalan.com/ohana/OhanaGenerals.user.js
 // ==/UserScript==
 
-// Ohana Generals 0.33.12 — the script itself is loaded from https://nekonormalan.com/ohana/ by your userscript manager (see @require above)
+// Ohana Generals 0.33.13 — the script itself is loaded from https://nekonormalan.com/ohana/ by your userscript manager (see @require above)
 // and updates by itself. Nothing to edit here.
