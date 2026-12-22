@@ -19,7 +19,7 @@
 // @connect      ohana.nekonormalan.com
 // @connect      nekonormalan.cloudflareaccess.com
 // @sandbox      raw
-// @require      https://nekonormalan.com/ohana/OhanaGenerals.js?v=0.33.18-e8ec6632
+// @require      https://nekonormalan.com/ohana/OhanaGenerals.js?v=0.33.18-ac25366b
 // @updateURL    https://nekonormalan.com/ohana/OhanaGenerals.user.js
 // @downloadURL  https://nekonormalan.com/ohana/OhanaGenerals.user.js
 // ==/UserScript==
